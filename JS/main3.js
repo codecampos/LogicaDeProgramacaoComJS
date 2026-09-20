@@ -1,0 +1,13 @@
+let valorDigitado
+
+alert("Verifica se um número é negativo ou positivo")
+valorDigitado = parseFloat(prompt("Digite um valor para comparar"))
+
+if (valorDigitado < 0)
+{
+    alert(`${valorDigitado} é negativo`)
+}
+else
+{
+    alert(`${valorDigitado} é positivo`)
+}
