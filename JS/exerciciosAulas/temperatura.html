@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Função e Fahrenheit com JavaScript</h1>
+    <p>Converter graus Fahrenheit para graus Celcius</p>
+    <p id="temp">Oi</p>
+
+    <script>
+        function paraCelcius(fahrenheit) {
+            return (5 / 9) * (fahrenheit - 32)
+        }
+        
+        let valor = paraCelcius(212)
+
+        document.getElementById("temp").innerHTML="O valor da temperatura convertida foi" + valor + "C"
+
+    </script>
+</body>
+
+</html>
