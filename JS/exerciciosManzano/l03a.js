@@ -1,13 +1,19 @@
-alert("Programa para calcular tabuada do 1-10 do número digitado")
+let contador, numero, produto, resultado
 
-let numero = 0
-let conta = 0
-let contadora = 1
+alert("Programa para mostrar a tabuada de um número")
 
-numero = parseInt(prompt("Digite um número:"))
+numero = parseFloat(prompt("Digite um número para calcular a tabuada:"))
+resultado = ""
 
-while (contadora < 11) {
-    conta = numero * contadora
-alert(`${numero} x ${contadora} = ${conta}`)
-contadora = contadora + 1
+contador = 1
+
+while (contador <= 10)
+{
+    produto = numero * contador
+    resultado = resultado + `${numero} x ${contador} = ${produto}\n`
+    contador = contador + 1
 }
+
+alert(`${resultado}`)
+
+// L03A) Multiplicar o número informado pelos inteiros de 1 a 10.
